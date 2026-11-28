@@ -3,61 +3,93 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Privacy policy for On Cue.">
+    <meta name="description" content="Privacy Policy for On Cue on iOS, iPadOS, macOS, and Android.">
     <title>Privacy Policy — On Cue</title>
     <link rel="stylesheet" href="../styles.css">
   </head>
   <body>
     <main>
-      <p class="eyebrow">Effective October 27, 2026</p>
-      <h1>Privacy Policy</h1>
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Your schedule stays on your device.</h1>
       <p class="lede">
-        On Cue works entirely on your device. The developer does not collect,
-        receive, or sell any personal data.
+        Effective November 27, 2026. On Cue runs locally on your iPhone, iPad,
+        Mac, and Android device. We do not collect, receive, transmit, or sell
+        any personal data.
       </p>
 
       <section class="panel">
         <h2>Calendar</h2>
         <p>
-          With your permission, On Cue reads the calendars on your device,
-          including accounts such as Google or Outlook that you have added in
-          iOS Settings. It uses event titles, times, and call links found in an
+          With your permission, On Cue reads the calendars configured on your
+          device, including accounts such as Google, Microsoft Outlook, Exchange,
+          or iCloud that you have added in your device settings. It uses event
+          titles, times, attendees, and call links or dial-in numbers found in an
           event’s URL, location, or notes to schedule alarms and show your
-          upcoming meetings. On Cue never changes or deletes your events, and
-          this information never leaves your device.
+          upcoming meetings. On Cue never modifies or deletes your calendar
+          events, and calendar data never leaves your device.
         </p>
       </section>
 
       <section class="panel">
-        <h2>Alarms and notifications</h2>
+        <h2>Alarms, notifications, and foreground playback</h2>
         <p>
-          On Cue schedules system alarms on your device for upcoming meetings,
-          and may show a local notification when it needs you to open the app
-          so alarms stay current. These are created on your device and are not
-          sent to any server.
+          On Cue schedules local system alarms, pre-alarm countdowns (Live
+          Activities on iOS and Live Updates on Android), wrap-up nudges for
+          back-to-back meetings, and full-screen lock-screen alerts on your
+          device. On Android, an active meeting alarm plays audio using a local
+          foreground media-playback service until you join, snooze, or dismiss
+          it. All notifications and alarms are generated locally on your device.
         </p>
       </section>
 
       <section class="panel">
-        <h2>Collection and sharing</h2>
+        <h2>Optional location for Leave-By alarms</h2>
         <p>
-          On Cue has no account system, analytics, advertising, tracking, or
-          cloud service, and makes no network requests of its own. When you tap
-          Join, the meeting link opens in the matching app or in your browser,
-          which is then governed by that service’s own privacy policy.
-        </p>
-        <p>
-          Your settings, such as alert timing and which calendars to use, are
-          stored only on your device and are removed when you delete the app.
+          If you turn on optional Leave-By Alarms for in-person meetings, On Cue
+          requests location access to estimate travel time from where your device
+          is now to meetings that include a physical address. On Android, travel
+          time is estimated strictly on-device from approximate location; on
+          Apple devices, Apple Maps calculates travel time. Your coordinates are
+          never stored on or sent to any server operated by On Cue.
         </p>
       </section>
 
       <section class="panel">
-        <h2>Shortcuts</h2>
+        <h2>On-device AI summaries (Android Gemini Nano)</h2>
         <p>
-          If you add the optional “Refresh On Cue Alarms” shortcut, the
-          Shortcuts app runs On Cue on a schedule you control. It refreshes
-          alarms on your device and sends nothing anywhere.
+          On supported Android devices, optional Pre-Call Prep Cues, 24-Hour Cue
+          Briefs, Quick Cue text parsing, and Running-Late message drafts run
+          entirely on your device through Android’s AICore (Gemini Nano) or a
+          deterministic local parser. No meeting titles, notes, or messages are
+          ever sent to external AI servers.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Collection, sharing, and backups</h2>
+        <p>
+          On Cue has no user accounts, analytics SDKs, crash-reporting trackers,
+          advertising, or proprietary cloud servers, and makes no tracking
+          requests. When you tap Join, Directions, or Share, the link or text
+          opens in the app you choose (such as Zoom, Google Meet, Microsoft
+          Teams, Maps, or Messages), which is governed by that service’s own
+          privacy policy.
+        </p>
+        <p>
+          Your preferences (such as default lead time and muted series) are
+          stored on your device and may sync through your own Apple iCloud
+          Key-Value Store or Google Android Auto Backup account if enabled on
+          your device. Deleting the app removes its local data.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Shortcuts (iOS)</h2>
+        <p>
+          On iPhone and iPad, if you add the optional “Refresh On Cue Alarms”
+          shortcut, Apple’s Shortcuts app runs On Cue on a schedule you control.
+          It refreshes alarms locally and sends nothing anywhere. On Android,
+          calendar changes sync automatically in the background without Shortcuts.
         </p>
       </section>
 
@@ -67,7 +99,7 @@
           <a href="https://github.com/jaguirre2192/oncue-support/issues/new">
             Open a privacy or support request on GitHub
           </a>.
-          Please don’t include meeting details or links.
+          Please don’t include confidential meeting details or call links.
         </p>
       </section>
 
